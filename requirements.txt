@@ -1,0 +1,17 @@
+fastapi==0.110.0
+uvicorn==0.27.1
+httpx==0.27.0
+pydantic==2.6.4
+
+# Pinned for component_b_rag
+sentence-transformers==2.5.1
+chromadb==0.4.24
+
+# Pinned for component_c_asr
+openai-whisper==20231117
+
+# Pinned for component_d_pii
+spacy==3.7.4
+
+# Test & Utilities
+gtts==2.5.1
