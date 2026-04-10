@@ -29,7 +29,7 @@ This prototype demonstrates a GDPR-compliant AI assistant bridging four core loc
 
 ### 2. Installation
 ```bash
-git clone <repo-url>
+git clone https://github.com/veeraprathp/onPrem-AI-assistant
 cd "OnPrem AI Assistant"
 
 # Install dependencies in a virtual environment
