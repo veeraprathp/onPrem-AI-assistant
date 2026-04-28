@@ -1,7 +1,7 @@
 # On-Prem AI Assistant
 
 **A fully local, end-to-end AI pipeline for German-language enterprise documents**  
-*Master's Thesis Assessment Submission (Miinla GmbH)*
+
 
 ⚠️ **Privacy First:** No data leaves your machine. No cloud API keys required.
 
