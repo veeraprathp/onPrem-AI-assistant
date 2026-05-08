@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Editor / OS clutter
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Generated data — regenerate with: python setup_data.py
+data/dsgvo_wikipedia.txt
+data/test_query.mp3
+data/audio_samples/
+
+# Keep the data/ folder itself tracked
+!data/.gitkeep
+
+# Generated evaluation output — regenerate with: uv run python evaluation/test_rag.py
+evaluation/qa_results.json
+
+# Keep evaluation scripts tracked
+!evaluation/.gitkeep
+!evaluation/test_rag.py
+!evaluation/test_pii.py
+!evaluation/generate_audio_samples.py
+
+# Slide deck notes (for personal use only, not part of deliverable code)
+UPDATES.md
+
+# Original task brief (not part of the project codebase)
+Task_Instructions.md
+
+# Hugging Face / Whisper model caches
+.cache/
+*.cache
+
+# Chroma DB ephemeral data (should never persist, but just in case)
+chroma/
